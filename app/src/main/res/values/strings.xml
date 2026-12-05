@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FitForge</string>
+    <string name="title_activity_splashscreenok">FitForge</string>
+    <string name="welcome_title">Muscle Building App</string>
+    <string name="chest_day">Chest Day</string>
+    <string name="focus_hypertrophy_upper_chest"><![CDATA[Focus: Hypertrophy & Upper Chest]]></string>
+</resources>

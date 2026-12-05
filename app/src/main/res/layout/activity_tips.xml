@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+  <androidx.appcompat.widget.Toolbar
+      android:id="@+id/tipsToolbar"
+      android:layout_width="match_parent"
+      android:layout_height="?attr/actionBarSize"
+      android:background="@color/colorPrimaryDark"
+      app:title="NUTRITION &amp; TIPS"
+      app:titleTextColor="#FFF"
+      app:navigationIcon="@drawable/arrow"
+      app:layout_constraintTop_toTopOf="parent" />
+
+  <RadioGroup
+      android:id="@+id/radioGroup"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:padding="12dp"
+      android:background="#1E1E1E"
+      app:layout_constraintTop_toBottomOf="@id/tipsToolbar">
+
+    <RadioButton
+        android:id="@+id/rbNutrition"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Nutrition"
+        android:textColor="#FFF"
+        android:buttonTint="#FF9800"
+        android:checked="true"
+        android:gravity="center"
+        android:textSize="16sp"
+        android:textStyle="bold"/>
+
+    <RadioButton
+        android:id="@+id/rbEntrainement"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Training"
+        android:textColor="#FFF"
+        android:buttonTint="#FF9800"
+        android:gravity="center"
+        android:textSize="16sp"
+        android:textStyle="bold"/>
+
+  </RadioGroup>
+
+  <ListView
+      android:id="@+id/listViewTips"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:divider="@null"
+      android:dividerHeight="0dp"
+      android:padding="8dp"
+      android:clipToPadding="false"
+      android:background="#121212"
+      app:layout_constraintTop_toBottomOf="@id/radioGroup"
+      app:layout_constraintBottom_toBottomOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
